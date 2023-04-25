@@ -1,4 +1,5 @@
 ### Katie
+* Turning an idea into code- especially split up into a group of five people- is an interesting challenge. Getting four other people to connect their visions of their given tasks to this project can have wildly different results.
 ### Roman
 * After using android studio for the first sprint and seeing how our app functions. I believe that the possibilities for our group are endless.
 ### David
