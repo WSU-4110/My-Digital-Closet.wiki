@@ -1,7 +1,16 @@
 ## Home
 * [Home](https://github.com/WSU-4110/My-Digital-Closet/wiki)
 
-# Scrum meetings
+## Sprint Plans
+* Sprint Plan 1
+* Sprint Plan 2
+* Sprint Plan 3
+
+## Sprint Retrospectives
+* [Sprint 1](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-1-Retrospective)
+* Sprint 2
+* Sprint 3
+
 ## Sprint 1 Scrum Meetings
 * [January 22nd](https://github.com/WSU-4110/My-Digital-Closet/wiki/Scrum-Meeting-1-22)
 * [January 29th](https://github.com/WSU-4110/My-Digital-Closet/wiki/Scrum-Meeting-1-29)
