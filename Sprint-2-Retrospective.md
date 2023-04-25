@@ -2,6 +2,7 @@
 ### Roman
 * After going through sprint 2 our team realized that we were behind on progress. However, with our skills, I knew that we would be ready for sprint 3 and have a fully functional app. 
 ### David
+* As we concluded sprint 2, it was evident that our progress was slower than anticipated. However, we identified the key objectives that needed to be met in order to reach our end goal. Some of these crucial tasks included creating a functional navigation bar, designing a settings page, and generating outfit images in PNG format with specific dimensions
 ### Ayesha
 * We were behind in progress but we knew what we needed to do to make it to the finish line
 Like a working nav bar
