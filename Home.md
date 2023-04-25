@@ -1,9 +1,9 @@
-# Welcome to the My-Digital-Closet wiki!
+#  Welcome to the My-Digital-Closet wiki!
 
-## What is My Digital Closet you ask.......
+##  What is My Digital Closet you ask.......
 My Digital Closet is a wardrobe cataloging app that helps users organize their clothing items into different categories and create outfits based on what they find suits them best regarding their style. Users can add items by uploading images of their clothes into the app which we store in our database to allow our users to access their outfits whenever they please.
 
-### Team Members:
+###  Team Members:
 * Katie O'Donnell
 * Ayesha Helal
 * Roman Gjokaj
