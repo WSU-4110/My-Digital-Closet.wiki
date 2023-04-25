@@ -2,9 +2,9 @@
 * [Home](https://github.com/WSU-4110/My-Digital-Closet/wiki)
 
 ## Sprint Plans
-* Sprint Plan 1
-* Sprint Plan 2
-* Sprint Plan 3
+* [Sprint Plan 1](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-Plan-1)
+* [Sprint Plan 2](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-Plan-2)
+* [Sprint Plan 3](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-Plan-3)
 
 ## Sprint Retrospectives
 * [Sprint 1](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-1-Retrospective)
