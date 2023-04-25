@@ -1,5 +1,6 @@
 ### Katie
 ### Roman
+*After using android studio for the first sprint and seeing how our app functions. I believe that the possibilities for our group are endless.
 ### David
 ### Ayesha
 * This app had a lot more smaller steps that go into it when you broke it down and what how we can make the vision come to life
