@@ -1,4 +1,5 @@
 ### Katie
+* What works for Java does not necessarily translate into Android Studio. Yes, it uses Java, but needing to account for how each of these issues apply to the design page can be tricky. At the end of the day, make the code simple, and the method names unique enough to stand out and work in their given problem.
 ### Roman
 * After going through sprint 2 our team realized that we were behind on progress. However, with our skills, I knew that we would be ready for sprint 3 and have a fully functional app. 
 ### David
