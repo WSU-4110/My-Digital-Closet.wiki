@@ -9,7 +9,7 @@
 ## Sprint Retrospectives
 * [Sprint 1](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-1-Retrospective)
 * [Sprint 2](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-2-Retrospective)
-* Sprint 3
+* [Sprint 3](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-3-Retrospective)
 
 ## Sprint 1 Scrum Meetings
 * [January 22nd](https://github.com/WSU-4110/My-Digital-Closet/wiki/Scrum-Meeting-1-22)
