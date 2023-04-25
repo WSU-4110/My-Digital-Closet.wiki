@@ -1,4 +1,5 @@
 ### Katie
+* Finding time for this project was difficult, but we managed to pull it off. What helps is that me and my team were in the same boat, and I'd say that- while the sailing was choppy- we made it in the end.
 ### Roman
 * Finally, After sprint 3 was finished and our app that my fellow team members and I worked on for the whole semester was fully functional. I've come to realize that this not only helps us with seeing what the real world is going to look like once we find a career in the computer science field. But it helps us build skills that are needed in college and the workforce like communication, teamwork, and being able to problem-solve when we run into issues. Overall, Sprint 3 went well and was 10 times better than Sprints 2 and 1 and I've learned so much from this experience. 
 ### David
