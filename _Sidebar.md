@@ -8,7 +8,7 @@
 
 ## Sprint Retrospectives
 * [Sprint 1](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-1-Retrospective)
-* Sprint 2
+* [Sprint 2](https://github.com/WSU-4110/My-Digital-Closet/wiki/Sprint-2-Retrospective)
 * Sprint 3
 
 ## Sprint 1 Scrum Meetings
